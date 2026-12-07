@@ -877,7 +877,7 @@ export const GEN_AI_REQUEST_PARAMETERS: Readonly<Record<string, string>> = {
   // choice.count ("the target number of candidate completions to return"):
   // OpenAI `n`, Google `candidateCount`, Cohere `num_generations`.
   "choice.count": GEN_AI_REQUEST_CHOICE_COUNT,
-  n: GEN_AI_REQUEST_CHOICE_COUNT,
+  false: GEN_AI_REQUEST_CHOICE_COUNT,
   candidate_count: GEN_AI_REQUEST_CHOICE_COUNT,
   candidateCount: GEN_AI_REQUEST_CHOICE_COUNT,
   num_generations: GEN_AI_REQUEST_CHOICE_COUNT,
