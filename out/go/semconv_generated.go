@@ -883,7 +883,7 @@ var GenAIRequestParameters = map[string]string{
 	// choice.count ("the target number of candidate completions to return"):
 	// OpenAI `n`, Google `candidateCount`, Cohere `num_generations`.
 	"choice.count":    GenAIRequestChoiceCount,
-	"n":               GenAIRequestChoiceCount,
+	"false":           GenAIRequestChoiceCount,
 	"candidate_count": GenAIRequestChoiceCount,
 	"candidateCount":  GenAIRequestChoiceCount,
 	"num_generations": GenAIRequestChoiceCount,
